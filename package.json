@@ -1,6 +1,6 @@
 {
   "name": "adorbis-init",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Configure any AI coding tool to use Adorbis AI in 30 seconds",
   "bin": {
     "adorbis-init": "bin/adorbis-init.js"
