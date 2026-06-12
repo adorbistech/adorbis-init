@@ -1,5 +1,10 @@
 # adorbis-init
 
+<div align="center">
+<img src="banner.svg" alt="ADORBIS-AI" width="100%"/>
+<br/><br/>
+</div>
+
 Configure any AI coding tool to use Adorbis AI in 30 seconds.
 
 ```bash
